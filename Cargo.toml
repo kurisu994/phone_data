@@ -3,6 +3,7 @@ name = "phone_data"
 version = "0.1.0"
 authors = ["Kurisu <lucifer994@gmail.com>"]
 edition = "2024"
+license-file = "LICENSE"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
